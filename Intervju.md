@@ -5,6 +5,6 @@
 4. Koje medote se koriste za placanje?
 5. Da li je potrebno printanje racuna na ekran a i ovako na papir?
 6. Da li ima ogranicen broj proizvoda koji se mogu kupiti unutar jedne kupovine?
-7. 
+
 
 
